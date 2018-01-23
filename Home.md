@@ -1,7 +1,30 @@
-
 # ページ一覧
 1.開発経験
+  * 言語
+    * Java
+    * C++
+    * PHP
+    * access
+    * VBA
+    * Swift
+
+  * FW(フレームワーク)
+    * Yii(PHP)
+    * 現場独自FW(Java,C++)
+
   * DB
-    * ORACLE
-*
-*
+    * ORACLE(RDB)
+    * MYSQL(RDB)
+    * TokyoTyrant,TokyoCabinet(KVS)
+
+  * バージョン管理
+    * GitHub(soureTree使用)
+    * SVN
+
+  * 統合開発環境
+    * Eclipse
+    * Xcode
+
+2.
+  *
+    
